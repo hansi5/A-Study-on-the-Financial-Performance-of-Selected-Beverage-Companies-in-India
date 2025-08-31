@@ -73,7 +73,7 @@ The project aims to evaluate and compare the **financial performance** of five l
 
 ---
 
-## 📅 Year
+## Year
 **March 2024**
 
 ---
